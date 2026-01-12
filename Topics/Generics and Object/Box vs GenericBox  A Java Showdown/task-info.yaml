@@ -1,0 +1,9 @@
+type: unsupported
+custom_name: "Box vs GenericBox: A Java Showdown"
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/31225#comment
+status: Solved
+record: -1

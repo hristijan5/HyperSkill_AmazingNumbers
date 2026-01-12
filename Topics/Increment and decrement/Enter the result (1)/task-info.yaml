@@ -1,0 +1,9 @@
+type: unsupported
+custom_name: Enter the result
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/6584#comment
+status: Solved
+record: -1

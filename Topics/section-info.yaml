@@ -1,0 +1,24 @@
+content:
+  - Calling methods
+  - Reflection basics
+  - Retrieving Class instances
+  - Runtime type checking
+  - Throwing exceptions
+  - LocalDate
+  - LocalTime
+  - NullPointerException
+  - Integer types and operations
+  - LocalDateTime
+  - Template method
+  - Wrapping classes. Boxing
+  - Lambda expressions
+  - Arithmetic operations
+  - Increment and decrement
+  - Floating-point types and operations
+  - Method references
+  - Conditional statement
+  - For loop
+  - While and do-while loops
+  - Switch expression
+  - Generics and Object
+  - Declaring functionality with interfaces
