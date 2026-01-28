@@ -1,0 +1,9 @@
+type: unsupported
+custom_name: Boolean expression
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/2684#comment
+status: Solved
+record: -1

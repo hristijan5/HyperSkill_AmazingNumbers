@@ -18,6 +18,9 @@ files:
   - name: test/util/UserProgram.java
     visible: true
     learner_created: false
+  - name: test/BuzzChecker.java
+    visible: true
+    learner_created: false
   - name: test/NumbersTest.java
     visible: true
     learner_created: false

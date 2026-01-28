@@ -3,7 +3,7 @@ hyperskill_project:
   ide_files: https://hyperskill.org/api/projects/184/additional-files/additional_files.json
   is_template_based: false
   use_ide: true
-update_date: "Mon, 22 Dec 2025 20:44:35 UTC"
+update_date: "Wed, 28 Jan 2026 09:15:26 UTC"
 stages:
   - id: 931
     step: 13198
@@ -86,10 +86,10 @@ topics:
       theory_id: 10570
     - title: What are bugs
       theory_id: 5504
-    - title: Debugging overview
-      theory_id: 14368
     - title: IntelliJ IDEA
       theory_id: 37202
+    - title: Debugging overview
+      theory_id: 14368
     - title: Run and debug with IntelliJ IDEA
       theory_id: 37206
     - title: Debugging simple constructs
